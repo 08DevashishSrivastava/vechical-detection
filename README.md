@@ -122,7 +122,7 @@ This project is licensed under the MIT License – free to use and modify.
 🙋‍♂️ Author
 Devashish Srivastava
 Computer Science Student
-📧 Email: your-email@example.com
+📧 Email: your-devashishsri08.com
 
 If you want, I can:
 
